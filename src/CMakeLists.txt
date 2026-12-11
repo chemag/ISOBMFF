@@ -74,6 +74,7 @@ add_library(isobmff
     URL.cpp
     URN.cpp
     Utils.cpp
+    VPCC.cpp
     WIN32.cpp
 
 )

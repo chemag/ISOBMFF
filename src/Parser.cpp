@@ -80,6 +80,7 @@
 #include <TKHD.hpp>
 #include <URL.hpp>
 #include <URN.hpp>
+#include <VPCC.hpp>
 #include <cstring>
 #include <map>
 #include <stdexcept>
@@ -470,6 +471,9 @@ const BoxFactories* BuildDefaultBoxes() {
   });
   table.RegisterBox("av1C", [=]() -> std::shared_ptr<Box> {
     return std::make_shared<AV1C>();
+  });
+  table.RegisterBox("vpcC", [=]() -> std::shared_ptr<Box> {
+    return std::make_shared<VPCC>();
   });
   table.RegisterBox("av2E", [=]() -> std::shared_ptr<Box> {
     return std::make_shared<AV2SampleEntry>("av2E");

@@ -95,6 +95,7 @@
 #include <URL.hpp>
 #include <URN.hpp>
 #include <Utils.hpp>
+#include <VPCC.hpp>
 
 #ifdef _WIN32
 #include <WIN32.hpp>
