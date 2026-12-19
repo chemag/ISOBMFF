@@ -73,6 +73,7 @@
 #include <Parser.hpp>
 #include <SCHM.hpp>
 #include <STCO.hpp>
+#include <STSC.hpp>
 #include <STSD.hpp>
 #include <STSS.hpp>
 #include <STSZ.hpp>
@@ -450,6 +451,9 @@ const BoxFactories* BuildDefaultBoxes() {
   });
   table.RegisterBox("co64", [=]() -> std::shared_ptr<Box> {
     return std::make_shared<CO64>();
+  });
+  table.RegisterBox("stsc", [=]() -> std::shared_ptr<Box> {
+    return std::make_shared<STSC>();
   });
   table.RegisterBox("stts", [=]() -> std::shared_ptr<Box> {
     return std::make_shared<STTS>();

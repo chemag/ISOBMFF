@@ -86,6 +86,7 @@
 #include <Parser.hpp>
 #include <SCHM.hpp>
 #include <STCO.hpp>
+#include <STSC.hpp>
 #include <STSD.hpp>
 #include <STSS.hpp>
 #include <STSZ.hpp>
