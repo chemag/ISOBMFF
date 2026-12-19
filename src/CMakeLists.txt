@@ -64,6 +64,7 @@ add_library(isobmff
     PIXI.cpp
     SCHM.cpp
     SingleItemTypeReferenceBox.cpp
+    STCO.cpp
     STSD.cpp
     STSS.cpp
     STSZ.cpp

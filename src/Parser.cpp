@@ -71,6 +71,7 @@
 #include <PIXI.hpp>
 #include <Parser.hpp>
 #include <SCHM.hpp>
+#include <STCO.hpp>
 #include <STSD.hpp>
 #include <STSS.hpp>
 #include <STSZ.hpp>
@@ -442,6 +443,9 @@ const BoxFactories* BuildDefaultBoxes() {
   });
   table.RegisterBox("stz2", [=]() -> std::shared_ptr<Box> {
     return std::make_shared<STZ2>();
+  });
+  table.RegisterBox("stco", [=]() -> std::shared_ptr<Box> {
+    return std::make_shared<STCO>();
   });
   table.RegisterBox("stts", [=]() -> std::shared_ptr<Box> {
     return std::make_shared<STTS>();
