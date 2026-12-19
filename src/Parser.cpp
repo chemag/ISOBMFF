@@ -39,6 +39,7 @@
 #include <BinaryDataStream.hpp>
 #include <BinaryFileStream.hpp>
 #include <CDSC.hpp>
+#include <CO64.hpp>
 #include <COLR.hpp>
 #include <CTTS.hpp>
 #include <ContainerBox.hpp>
@@ -446,6 +447,9 @@ const BoxFactories* BuildDefaultBoxes() {
   });
   table.RegisterBox("stco", [=]() -> std::shared_ptr<Box> {
     return std::make_shared<STCO>();
+  });
+  table.RegisterBox("co64", [=]() -> std::shared_ptr<Box> {
+    return std::make_shared<CO64>();
   });
   table.RegisterBox("stts", [=]() -> std::shared_ptr<Box> {
     return std::make_shared<STTS>();

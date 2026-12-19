@@ -16,6 +16,7 @@ add_library(isobmff
     BinaryStream.cpp
     Box.cpp
     CDSC.cpp
+    CO64.cpp
     COLR.cpp
     config.h.in
     Container.cpp

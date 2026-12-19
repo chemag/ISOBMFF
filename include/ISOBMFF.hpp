@@ -44,6 +44,7 @@
 #include <BinaryStream.hpp>
 #include <Box.hpp>
 #include <CDSC.hpp>
+#include <CO64.hpp>
 #include <COLR.hpp>
 #include <CTTS.hpp>
 #include <Container.hpp>
